@@ -1,0 +1,64 @@
+# What it stands for<TAB>Biblical spelling(s), separated by |  -- words and phrases that are more or less than one keyword:
+# several keywords, operators, numbers, the end of a statement (;), or nothing at all (none)
+;	amen
+(none)	verily|lo|selah|hearken|i say unto thee|i say unto you|it came to pass|and it came to pass|i pray thee|fear not
+>	surpasseth|exceedeth|exceeds|doth exceed|do exceed|is greater than
+<	falleth short of|cometh short of|do fall short of|is less than
+>=	is no less than|be no less than|is at least
+<=	is no more than|be no more than|is at most
+=	equalleth|is equal unto|is even as
+<>	differeth from|is not equal unto|is unlike
++	plus|and yet|added unto
+-	less|minus
+*	times|multiplied by|all things|everything|all that is
+/	divided by
+||	conjoined with
+0.1 *	a tithe of
+* 7	sevenfold
+* 10	tenfold
+* 100	an hundredfold
+count ( * )	the number of them all
+count	the number of
+sum	the sum of
+avg	the mean of
+max	the greatest of
+min	the least of
+NOT NULL	never void
+NOT EXISTS	there is none|there is no|there be no|there was no
+IF NOT EXISTS	if there be none
+IF EXISTS	if it be found|if there be any
+CREATE TABLE	let there be a table called|let there be a tablet called|let there be a book called
+CREATE VIEW	let there be a vision called|let there be a revelation called
+CREATE SCHEMA	let there be a land called
+DROP TABLE	smite the table|smite the tablet
+RENAME TO	thou shalt be called
+PRIMARY KEY	firstborn and only
+GROUP BY	each after his|each after her|each after their|every one after his
+UNION ALL	and unto them
+WITH RECURSIVE	these are the generations of
+CROSS JOIN	be fruitful and multiply with
+DO NOTHING	turn the other cheek
+DATE	a day|a date
+INTERVAL 7 DAYS	a week
+INTERVAL 40 DAYS	forty days and forty nights
+INTERVAL 7 YEARS	a sabbath of years
+INTERVAL 50 YEARS	a jubilee
+2	a pair
+12	a dozen|the twelve
+20	a score
+40	twoscore|forty
+60	threescore
+70	threescore and ten
+80	fourscore
+100	an hundred
+200	two hundred
+300	three hundred
+400	four hundred
+500	five hundred
+600	six hundred
+700	seven hundred
+800	eight hundred
+900	nine hundred
+1000	a thousand
+490	seventy times seven
+666	the number of the beast

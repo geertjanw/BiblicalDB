@@ -1,0 +1,57 @@
+# name: test/sql/biblicaldb.test
+# description: test the Biblical dialect (the larger suite is test/test_biblicaldb.py)
+# group: [sql]
+
+require biblicaldb
+
+statement error
+BEHOLD 1;
+----
+Parser Error
+
+statement ok
+SET current_dialect = 'biblical';
+
+statement ok
+LET THERE BE A TABLE CALLED sons (id A NUMBER FIRSTBORN AND ONLY, name WORDS);
+
+statement ok
+BRING FORTH UNTO sons THESE (1, 'Reuben'), (2, 'Simeon');
+
+query IT
+BEHOLD id, name OUT OF sons SUCH AS id SURPASSETH 1;
+----
+2	Simeon
+
+# in lower case, the modern words next to the old ones, and AMEN at the end
+query I
+behold count(*) FROM sons AMEN
+----
+2
+
+query I
+BEHOLD THE NUMBER OF THEM ALL OUT OF sons SUCH AS name BE NOT VOID;
+----
+2
+
+# a keyword used as a name keeps its spelling
+statement ok
+AMEND TABLE sons BESTOW COLUMN kind SCRIPTURE;
+
+query T
+BEHOLD column_name OUT OF (PORTRAY sons) SUCH AS column_name = 'kind';
+----
+kind
+
+statement error
+BEHOLD ALL THINGS OUT OF SUCH AS;
+----
+Parser Error
+
+statement ok
+RESET current_dialect;
+
+statement error
+BEHOLD 1;
+----
+Parser Error

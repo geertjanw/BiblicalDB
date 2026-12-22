@@ -1,0 +1,6 @@
+# DuckDB type<TAB>Biblical spelling(s), separated by |  -- the first is the canonical one
+TEXT	scripture
+TINYINT	mustard_seed
+HUGEINT	sand_of_the_sea
+UUID	seal
+BLOB	manna

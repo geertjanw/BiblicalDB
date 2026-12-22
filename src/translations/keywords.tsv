@@ -1,0 +1,122 @@
+# SQL keyword<TAB>Biblical spelling(s), separated by |  -- the first is the canonical one; a spelling can be several words
+# Keywords that are not listed keep their modern spelling.
+SELECT	behold|shew forth|shew
+FROM	out of|from among
+WHERE	such as|wheresoever
+AND	and lo|moreover|and also
+OR	or peradventure
+AS	surnamed|which is called|whose name is|being
+ORDER	numbered|reckoned
+GROUP	gathered
+HAVING	sparing only those whose|if so be that
+QUALIFY	choosing only those whose|many are called but few are chosen
+LIMIT	and no more than|only the first
+OFFSET	passing over|after the first
+ASC	the first shall be first|the least first|upward
+DESC	the last shall be first|the greatest first|downward
+DISTINCT	divers|each but once
+ALL	every one
+INSERT	bring forth
+INTO	unto
+VALUES	these|even these|namely
+UPDATE	renew|transfigure
+SET	making|decree|ordain
+DELETE	cast out|blot out
+CREATE	let there be|fashion
+DROP	smite|lay waste to
+ALTER	amend|refashion
+TRUNCATE	flood
+ADD	bestow
+RENAME	name anew
+TABLE	tablet
+VIEW	vision|revelation
+SCHEMA	land
+DATABASE	kingdom
+SEQUENCE	succession
+MACRO	parable|proverb
+TYPE	kind|likeness
+ENUM	one of
+PRIMARY	firstborn
+UNIQUE	peerless|without equal
+FOREIGN	sojourning
+REFERENCES	beholden unto|begotten of
+CHECK	see that|ensure
+DEFAULT	failing which
+NULL	void|nought|without form and void
+NULLS	voids|noughts
+TRUE	yea
+FALSE	nay
+IS	be|art
+IN	among|amongst
+BETWEEN	betwixt
+LIKE	like unto|in the likeness of
+ILIKE	somewhat like unto
+EXISTS	there is|there be|there was
+CASE	judge
+WHEN	if so be|whensoever
+ELSE	otherwise
+END	endeth
+JOIN	yoked with|cleaveth unto
+ON	upon|according to
+USING	by means of|by the hand of
+LEFT	on the left hand
+RIGHT	on the right hand
+FULL	whole|entire
+INNER	inward
+OUTER	outward
+CROSS	athwart
+NATURAL	by nature
+UNION	together with
+INTERSECT	in common with
+EXCEPT	save|save only
+WITH	given
+RECURSIVE	begetting
+OVER	throughout|across
+PARTITION	parted
+PRECEDING	going before
+FOLLOWING	coming after
+CURRENT	this present|present
+UNBOUNDED	everlasting
+WINDOW	lattice|casement
+FILTER	winnowed|sifted
+FIRST	foremost
+LAST	hindmost
+CAST	turn
+TRY_CAST	seek to turn|seek_to_turn
+EXTRACT	draw forth
+INTERVAL	the space of|a span of|span
+EXCLUDE	withholding
+REPLACE	supplant
+RETURNING	yielding|rendering
+CONFLICT	strife|contention
+IGNORE	heed not
+CASCADE	and all that is therein
+TEMP	fleeting
+TEMPORARY	fleeting
+BEGIN	in the beginning
+COMMIT	it is written|so be it
+ROLLBACK	repent
+EXPLAIN	expound|unfold
+DESCRIBE	portray|set forth
+SHOW	reveal|disclose
+SUMMARIZE	take ye the sum of|abridge
+COPY	transcribe
+USE	dwell in|sojourn in
+RESET	restore
+CALL	call upon|invoke
+LOAD	summon
+ATTACH	graft in|annex
+DETACH	sever
+COALESCE	whichever be not void|first_not_void
+VARCHAR	words
+TEXT	scripture
+INT	a number|a whole number
+INTEGER	a number|a whole number
+BIGINT	a great number|a number as the sand of the sea
+SMALLINT	a small number
+BOOLEAN	yea or nay|a truth|truth
+DOUBLE	a fraction
+DEC	a just weight
+DECIMAL	a just weight
+TIMESTAMP	a moment|an appointed time
+TIME	an hour of the day

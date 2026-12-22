@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="921" height="152" viewBox="0 0 921 152">
+<rect width="921" height="152" rx="6" fill="#151b23"/>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13">
+<text x="16.0" y="30" fill="#ff7b72" textLength="46.8">BEHOLD</text>
+<text x="70.6" y="30" fill="#ff7b72" textLength="78.0">ALL THINGS</text>
+<text x="156.4" y="30" fill="#ff7b72" textLength="46.8">OUT OF</text>
+<text x="211.0" y="30" fill="#f0f6fc" textLength="31.2">sons</text>
+<text x="250.0" y="30" fill="#ff7b72" textLength="54.6">SUCH AS</text>
+<text x="312.4" y="30" fill="#ff7b72" textLength="31.2">AMEN</text>
+<text x="16.0" y="50" fill="#f0f6fc" textLength="319.8">Parser Error: syntax error at or near &quot;;&quot;</text>
+<text x="16.0" y="90" fill="#ff7b72" textLength="46.8">BEHOLD</text>
+<text x="70.6" y="90" fill="#f0f6fc" textLength="46.8">colour</text>
+<text x="125.2" y="90" fill="#ff7b72" textLength="46.8">OUT OF</text>
+<text x="179.8" y="90" fill="#f0f6fc" textLength="31.2">sons</text>
+<text x="218.8" y="90" fill="#ff7b72" textLength="31.2">AMEN</text>
+<text x="16.0" y="110" fill="#f0f6fc" textLength="514.8">Binder Error: Referenced column &quot;colour&quot; not found in FROM clause!</text>
+<text x="16.0" y="130" fill="#f0f6fc" textLength="218.4">Candidate bindings: &quot;mother&quot;</text>
+</g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="921" height="52" viewBox="0 0 921 52">
+<rect width="921" height="52" rx="6" fill="#151b23"/>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13">
+<text x="16.0" y="30" fill="#ff7b72" textLength="46.8">BEHOLD</text>
+<text x="70.6" y="30" fill="#f0f6fc" textLength="31.2">name</text>
+<text x="101.8" y="30" fill="#f0f6fc" textLength="7.8">,</text>
+<text x="117.4" y="30" fill="#79c0ff" textLength="39.0">count</text>
+<text x="156.4" y="30" fill="#f0f6fc" textLength="7.8">(</text>
+<text x="164.2" y="30" fill="#ff7b72" textLength="7.8">*</text>
+<text x="172.0" y="30" fill="#f0f6fc" textLength="7.8">)</text>
+<text x="187.6" y="30" fill="#ff7b72" textLength="31.2">OVER</text>
+<text x="226.6" y="30" fill="#f0f6fc" textLength="7.8">(</text>
+<text x="234.4" y="30" fill="#f0f6fc" textLength="7.8">)</text>
+<text x="250.0" y="30" fill="#ff7b72" textLength="15.6">AS</text>
+<text x="273.4" y="30" fill="#f0f6fc" textLength="39.0">total</text>
+<text x="320.2" y="30" fill="#ff7b72" textLength="31.2">FROM</text>
+<text x="359.2" y="30" fill="#f0f6fc" textLength="31.2">sons</text>
+<text x="398.2" y="30" fill="#ff7b72" textLength="62.4">NUMBERED</text>
+<text x="468.4" y="30" fill="#ff7b72" textLength="15.6">BY</text>
+<text x="491.8" y="30" fill="#f0f6fc" textLength="15.6">id</text>
+<text x="515.2" y="30" fill="#ff7b72" textLength="39.0">LIMIT</text>
+<text x="562.0" y="30" fill="#79c0ff" textLength="7.8">1</text>
+<text x="577.6" y="30" fill="#ff7b72" textLength="31.2">AMEN</text>
+</g>
+</svg>
